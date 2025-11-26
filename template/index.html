@@ -1,0 +1,23 @@
+{% extends 'base.html'%}
+{% load static %}
+
+
+{% block content %}
+
+<main>
+   <section class="hero">
+       <div class="container">
+           <div class="hero-text">
+               <h1>Welcome to FastFood</h1>
+               <p>Your favorite place for delicious meals.</p>
+               <a href="{% url 'category_list' %}" class="btn">Explore Menu</a>
+           </div>
+           <div class="hero-image">
+               <img src="/static/bg.jpg" alt="Delicious Fast Food">
+           </div>
+       </div>
+   </section>
+</main>
+  
+
+    {% endblock %}

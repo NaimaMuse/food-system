@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {%load static%}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<!-- <link rel="stylesheet" href="/static/css/style.css"> -->
+ <link rel="stylesheet" href="{%static 'css/style.css'%}">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="{%url 'home'%}" class="logo">Hargeisa Fast Food</a>
+                <ul class="nav-links">
+                    <li><a href="{%url 'home'%}">Home</a></li>
+                    <li><a href="{% url 'category_list' %}">category</a></li>
+                    <!-- <li><a href="{%url 'category_create'%}">add category</a></li> -->
+                    <li><a href="#contact">add new post</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@fastfood.com</p>
+                <p>Phone: +123 456 7890</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <p>
+                    <a href="#">Facebook</a> | 
+                    <a href="#">Twitter</a> | 
+                    <a href="#">Instagram</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

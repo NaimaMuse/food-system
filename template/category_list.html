@@ -1,0 +1,22 @@
+{%extends 'base.html'%}
+{% load static %}
+
+
+{% block content %}
+
+<h1>Categories</h1>
+<!-- <a href="{% url 'category_create' %}">Add New Category</a> -->
+<!-- <div class="category-grid">
+    {% for Category in categories %}
+        <div class="category-item">
+            <img src="{{ Category.image.url }}" alt="{{ Category.name }}">
+            <h2>{{ Category.name }}</h2>
+            <a href="{% url 'category_update' Category.pk %}">Edit</a>
+            <form method="POST" action="{% url 'category_delete' Category.pk %}">
+                {% csrf_token %}
+                <button type="submit">Delete</button>
+            </form>
+        </div> -->
+    {% endfor %}
+</div>
+{%endblock%}
